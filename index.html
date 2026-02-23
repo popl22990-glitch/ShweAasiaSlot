@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M9 Asia Download APK</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="m9 logo.jpg">
+
+<style>
+/* ===== GLOBAL ===== */
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:
+        radial-gradient(circle at top,#000000,#ff0000),
+        url("bg.png");
+    background-size:cover;
+    color:#fff;
+}
+.container1{
+    max-width:1200px;
+    margin:auto;
+    padding:30px 20px;
+}
+
+/* ===== TITLE ===== */
+.top{
+    text-align:center;
+}
+.site{
+    font-size:22px;
+    opacity:.75;
+}
+.title{
+    font-size:46px;
+    font-weight:800;
+    margin:10px 0;
+    color:#ffffff;
+    text-shadow:
+        0 0 10px #ff0000,
+        0 0 30px #ffffff;
+    animation:titleGlow 3s infinite alternate;
+}
+.subtitle{
+    font-size:20px;
+    opacity:.85;
+}
+
+/* ===== HERO ===== */
+.hero{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:center;
+    margin-top:50px;
+}
+.phone{
+    padding:20px;
+    border-radius:30px;
+    background:linear-gradient(145deg,#ffffff,#ffffff);
+    box-shadow:0 0 50px #ff000066;
+    animation:float 4s ease-in-out infinite;
+}
+.phone img{
+    width:300px;
+    border-radius:22px;
+}
+.hero-text{
+    max-width:420px;
+    margin:25px;
+}
+.hero-text h2{
+    font-size:32px;
+}
+
+/* ===== BUTTON ===== */
+.download-btn{
+    display:inline-block;
+    width: 230px;
+    text-align: center;
+    margin-top:10px;
+    padding:7px 28px;
+    font-size:16px;
+    font-weight:110;
+    color:#fff;
+    text-decoration:none;
+    border-radius:13px;
+    background:linear-gradient(45deg,#ff0000,#ff0000);
+    box-shadow:
+        0 0 5px #000000,
+        0 0 5px #000000;
+    animation:pulse 2s infinite;
+    transition:.3s;
+}
+..download-btn{
+    width: 190px;
+}
+.download-btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 20px #000000;
+}
+.count{
+    margin-top:10px;
+    font-size:14px;
+    opacity:.7;
+}
+
+/* ===== FEATURES ===== */
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:22px;
+    margin-top:70px;
+}
+.card{
+    background:rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:28px;
+    text-align:center;
+    box-shadow:0 0 25px rgba(0,0,0,.6);
+    transition:.4s;
+}
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 0 35px #ffd70066;
+}
+.card span{
+    font-size:38px;
+    filter:drop-shadow(0 0 10px gold);
+}
+
+/* ===== WARNING ===== */
+.warning{
+    margin-top:55px;
+    padding:25px;
+    border-radius:18px;
+    background:linear-gradient(135deg,rgba(255,0,0,.25),rgba(255,0,0,.1));
+    box-shadow:0 0 25px rgba(255,0,0,.4);
+}
+
+/* ===== FOOTER ===== */
+.footer{
+    text-align:center;
+    margin-top:60px;
+    font-size:14px;
+    opacity:.6;
+}
+  
+  .ss{
+    width:300px;
+  }
+
+  .tst {
+    background-color: #fff;
+    color: #000;
+    margin-top: 30px;
+  }
+
+/* ===== ANIMATIONS ===== */
+@keyframes pulse{
+    0%{box-shadow:0 0 20px #000000;}
+    50%{box-shadow:0 0 45px #000000;}
+    100%{box-shadow:0 0 20px #ff0000;}
+}
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-12px);}
+    100%{transform:translateY(0);}
+}
+@keyframes titleGlow{
+    from{text-shadow:0 0 10px #ffffff;}
+    to{text-shadow:0 0 40px #ffffff;}
+}
+
+
+
+
+.title1{
+    font-size:12px;
+    font-weight:800;
+    margin:10px 0;
+    color:#ffffff;
+    text-shadow:
+        0 0 10px #ffffff,
+        0 0 30px #ffffff;
+    animation:titleGlow 3s infinite alternate;
+}
+.subtitle1{
+    font-size:20px;
+    opacity:.85;
+}
+
+
+
+    *,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+
+.img{
+    width: 200px;
+    height: 100px;
+}
+
+.wrapper {
+  margin-top: 2rem;
+  width: 90%;
+  max-width: 1536px;
+  margin-inline: auto;
+  height: 100px;
+  position: relative;
+  overflow: hidden;
+  mask-image: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0),
+    rgba(0, 0, 0, 1) 20%,
+    rgba(0, 0, 0, 1) 80%,
+    rgba(0, 0, 0, 0)
+  );
+}
+
+@keyframes scrollLeft {
+  to {
+    left: -200px;
+  }
+}
+
+@keyframes scrollRight {
+  to {
+    right: -200px;
+  }
+}
+
+.itemLeft,
+.itemRight {
+  width: 200px;
+  height: 100px;
+  background-color: #e11d48;
+  border-radius: 6px;
+  position: absolute;
+  animation-timing-function: linear;
+  animation-duration: 30s;
+  animation-iteration-count: infinite;
+}
+
+.itemLeft {
+  left: max(calc(200px * 8), 100%);
+  animation-name: scrollLeft;
+}
+
+.itemRight {
+  right: max(calc(200px * 8), calc(100% + 200px));
+  animation-name: scrollRight;
+}
+
+.item1 {
+  animation-delay: calc(30s / 8 * (8 - 1) * -1);
+}
+
+.item2 {
+  animation-delay: calc(30s / 8 * (8 - 2) * -1);
+}
+
+.item3 {
+  animation-delay: calc(30s / 8 * (8 - 3) * -1);
+}
+
+.item4 {
+  animation-delay: calc(30s / 8 * (8 - 4) * -1);
+}
+
+.item5 {
+  animation-delay: calc(30s / 8 * (8 - 5) * -1);
+}
+
+.item6 {
+  animation-delay: calc(30s / 8 * (8 - 6) * -1);
+}
+
+.item7 {
+  animation-delay: calc(30s / 8 * (8 - 7) * -1);
+}
+
+.item8 {
+  animation-delay: calc(30s / 8 * (8 - 8) * -1);
+}
+
+.coo {
+  color: #ff0000;
+  font-size: 30px;
+  text-shadow:
+        0 0 50px #ffffff,
+        0 0 30px #ffffff;
+    animation:titleGlow 5s infinite alternate;
+}
+
+    
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- TOP -->
+    <div class="top">
+        <div class="site"></div>
+        <div class="title">M9Asia Myanmar No.1 APK</div>
+        <div class="subtitle coo">ios & Android ဖုန်းများအတွက် တိုက်ရိုက် Download</div>
+
+        <p class="title1">M9Asia ကို ပိုပြီးမိုက်စေဖို့အတွက် သင့်အတွက် ထူးခြားပြီး သင့်တင့်တဲ့ ပရိုမိုးရှင်းတွေကို ရရှိနိုင်မယ့် M9Asia မှာ အခုပဲ ဝင်ရောက်ပါ!</p>
+        
+        <marquee class="tst">
+M9Asia များ ငွေမထုတ်ပေးခြင်းကို တိုင်ကြားနိုင်ပါသည်၊ မူရင်း /ပင်ရင်း တိုက်ရိုက် ရှမ်းကိုးမီး
+</marquee>
+
+    </div>
+
+    <!-- HERO -->
+    <div class="hero">
+        <div class="phone">
+            <img src="m9 logo.jpg" alt="App Screenshot">
+        </div>
+
+        <div class="hero-text">
+            <h2>M9Asia Myanmar No.1 </h2>
+            <p>
+                M9Asia App သည်  
+                Android အသုံးပြုသူများအတွက်  
+                မြန်ဆန်၊ လွယ်ကူပြီး ပျော်ရွှင်စရာဂိမ်းများကို ပေးစွမ်းပါသည်။
+            </p>
+
+            <a class="download-btn" href="https://dl.dropboxusercontent.com/s/zzdw2iu119vfojw/m9.apk">
+                ⬇ APK ဒေါင်းလုပ်လုပ်ရန်
+            </a>
+          
+            <a class="download-btn" href="https://www.11m9.com">
+                ⬇ တိုက်ရိုက်လင့်ကစားရန်
+            </a>
+
+            <div class="count">⬇ 999,000+ Downloads</div>
+            <div class="count">⬇ 99,900+ Now Playing</div>
+          <div class="count">M9Asia ဂိမ်းအကောင့်ကို Viber (သို့) Telegram မှာအခမဲ့ရယူနိုင်ပါသည်။
+Viber (or) Telegram ကိုအလွယ်တကူဆက်သွယ်ရန် အောက်ပါ Button ကိုနှိပ်ပါ</div>
+
+<hr class="wp-block-separator has-alpha-channel-opacity">
+           
+                
+          <a href="https://tinyurl.com/ShweAsia-Viber" style="
+  display: inline-block;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+">
+  Viber သို့ဆက်သွယ်ရန်
+</a>
+        <hr class="wp-block-separator has-alpha-channel-opacity">
+
+          <a href="https://t.me/shweasiaslot_bot" target="_blank" style="
+  display: inline-block;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+">
+  Telegram ဆက်သွယ်ရန်
+</a>
+ 
+      <hr class="wp-block-separator has-alpha-channel-opacity">
+          
+          <div class="count"> Viber : +959694673942 ဆက်သွယ်နိုင်ပါသည်၊၊</div>
+      </div>
+        </div>
+      
+        </div>
+
+
+
+    <div class="wrapper">
+  <div class="itemLeft item1">
+    <a href="http://www.11m9.com/"> <img class="img" src="olympgold.png" alt="App Screenshot">
+  </div>
+  <div class="itemLeft item2">
+    <img class="img" src="BoxingKing.webp" alt="App Screenshot">
+  </div>
+  <div class="itemLeft item3">
+     <img class="img" src="CrazySeven.webp" alt="App Screenshot">
+  </div>
+  <div class="itemLeft item4">
+    <img class="img" src="GoldenEmpire.webp" alt="App Screenshot">
+  </div>
+  <div class="itemLeft item5">
+    <img class="img" src="HappyFishing.webp" alt="App Screenshot">
+  </div>
+  <div class="itemLeft item6">
+    <img class="img" src="Sweet_Bonanza.webp" alt="App Screenshot">
+  </div>
+  <div class="itemLeft item7">
+    <img class="img" src="Starlight_Princess.webp" alt="App Screenshot">
+  </div>
+  <div class="itemLeft item8">
+    <img class="img" src="Sugar_Rush.webp" alt="App Screenshot">
+  </div>
+</div>
+<div class="wrapper">
+  <div class="itemRight item1">
+    <img class="img" src="7Up7Down.webp" alt="App Screenshot">
+  </div>
+  <div class="itemRight item2">
+    <img class="img" src="Baccarat.webp" alt="App Screenshot">
+  </div>
+  <div class="itemRight item3">
+    <img class="img" src="blackjack.webp" alt="App Screenshot">
+  </div>
+  <div class="itemRight item4">
+    <img class="img" src="Cardmatka.webp" alt="App Screenshot">
+  </div>
+  <div class="itemRight item5">
+    <img class="img" src="fish-prawn-crab2.webp" alt="App Screenshot">
+  </div>
+  <div class="itemRight item6">
+    <img class="img" src="sic-bo.webp" alt="App Screenshot">
+  </div>
+  <div class="itemRight item7">
+    <img class="img" src="tai-xiu.webp" alt="App Screenshot">
+  </div>
+  <div class="itemRight item8">
+    <img class="img" src="ThaiFishPrawnCrab.webp" alt="App Screenshot"></a>
+  </div>
+</div>
+
+    <!-- FEATURES -->
+    
+   
+    <!-- WARNING -->
+    <div class="warning">
+        ⚠ APK ဖိုင် Install ပြုလုပ်ရန်  
+        Android Setting မှ “Allow Unknown Sources” ကို ဖွင့်ထားရန် လိုအပ်ပါသည်။
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2020 M9 Asia . All Rights Reserved.
+    </div>
+
+</div>
+
+  
+</body>
+</html>
+
+
+
+
+
+
+
